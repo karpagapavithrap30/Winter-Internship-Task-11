@@ -1,0 +1,16 @@
+# Environment variables and secrets
+.env
+.env.*
+
+# Dependencies
+node_modules/
+
+# Logs
+logs/
+*.log
+
+# Build outputs
+dist/
+
+# Local tooling runtime metadata
+.github/modernize/
